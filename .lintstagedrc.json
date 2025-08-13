@@ -1,0 +1,4 @@
+{
+  "*.{js,jsx,ts,tsx}": ["biome check --vcs-use-ignore-file=true --write"],
+  "*.{json,css,md}": ["biome check --vcs-use-ignore-file=true --write"]
+}
