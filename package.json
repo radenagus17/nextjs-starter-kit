@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "next lint",
     "biome:check": "biome ci --vcs-use-ignore-file=true",
-    "biome:fix": "biome check --vcs-use-ignore-file=true --write"
+    "biome:fix": "biome check --vcs-use-ignore-file=true --write",
+    "format": "biome check --vcs-use-ignore-file=true --write .",
+    "prepare": "husky"
   },
   "dependencies": {
     "next": "15.4.6",
