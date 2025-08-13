@@ -1,4 +1,4 @@
-import Image from "next/image"
+import Image from "next/image";
 
 export default function Home() {
   return (
@@ -23,9 +23,8 @@ export default function Home() {
           <li className="tracking-[-.01em]">
             Save and see your changes instantly.
           </li>
-          <li className="tracking-[-.01em]">
-            testing
-          </li>
+          <li className="tracking-[-.01em]">testing</li>
+          <li className="tracking-[-.01em]">hallo world</li>
         </ol>
 
         <div className="flex flex-col items-center gap-4 sm:flex-row">
