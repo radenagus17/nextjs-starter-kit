@@ -1,0 +1,35 @@
+# Ignore node_modules
+node_modules
+
+# Ignore build output
+.next
+
+# Ignore coverage
+coverage
+dist
+
+# Ignore logs
+# Ignore git stuff
+.git
+.gitignore
+
+# Ignore README and config files
+README.md
+commitlint.config.js
+.prettierrc
+.prettierignore
+.eslintrc.js
+.lintstagedrc.js
+tsconfig.json
+next.config.ts
+postcss.config.mjs
+
+# Ignore public assets
+public
+
+# Ignore generated types (kalau pakai GraphQL Codegen atau Prisma)
+prisma/migrations
+
+# Ignore lock files (optional)
+package-lock.json
+pnpm-lock.yaml
